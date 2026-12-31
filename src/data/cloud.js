@@ -8,9 +8,9 @@
 
     const { SYNCED_COLLECTIONS } = FD.lists;
 
-    const SUPABASE_URL = "https://vztrttetazdswwtroude.supabase.co";
+    const SUPABASE_URL = "https://xispdwximjmmeyqqzswb.supabase.co";
 
-    const SUPABASE_KEY = "sb_publishable_llWBFoeSd2chUVvsqCkInA_8zMmyIZC";
+    const SUPABASE_KEY = "sb_publishable_MFBZC2AYeaz03lrdBddYuA_-3kKpVIS";
 
     const cloudConfigured = SUPABASE_URL.startsWith("https://") && !SUPABASE_KEY.startsWith("YOUR_");
 

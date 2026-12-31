@@ -536,3 +536,4 @@ notify pgrst, 'reload schema';
 --   drop function if exists public.log_record_change();
 --   drop table if exists public.record_changes;
 -- =====================================================================
+--bNEM4?tMpC38E!q
