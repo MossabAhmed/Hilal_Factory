@@ -11,7 +11,7 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     # المسموح به: ملفات الموقع نفسه وقاعدة بيانات Supabase فقط.
     # إن غيّرت مشروع Supabase في src/data/cloud.js فغيّر رابطه هنا أيضًا (مرتين) وإلا توقف الدخول.
-    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://vztrttetazdswwtroude.supabase.co wss://vztrttetazdswwtroude.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' https://xispdwximjmmeyqqzswb.supabase.co wss://xispdwximjmmeyqqzswb.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
 
 # عامل التطبيق المثبّت: يُفحص من جديد عند كل فتح، فلا يبقى الهاتف على نسخة قديمة.
 [[headers]]
